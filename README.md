@@ -1,5 +1,7 @@
 # Homebrew tap for Zeltro
 
+**Zeltro is Linux-only since 2026-12-01; this tap is no longer maintained.**
+
 ```bash
 brew install --cask canebaycomputers/zeltro/zeltro
 brew upgrade --cask zeltro
